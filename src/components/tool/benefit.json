@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_tool_benefits",
+  "info": {
+    "displayName": "Benefit",
+    "icon": "check",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

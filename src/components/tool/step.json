@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_tool_steps",
+  "info": {
+    "displayName": "Step",
+    "icon": "bulletList",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    }
+  }
+}
